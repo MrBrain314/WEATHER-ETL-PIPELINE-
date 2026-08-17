@@ -1,4 +1,4 @@
-# Cle API et secrets - ne jamais publier
+# Cle API et secrets - Jamais publier
 .env
 
 # Python
@@ -7,5 +7,4 @@ __pycache__/
 .venv/
 venv/
 
-# Donnees generees (optionnel : decommente si tu ne veux pas versionner les CSV)
 # data/
