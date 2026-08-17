@@ -148,5 +148,5 @@ ajouterait par-dessus la même logique :
 
 Projet réalisé dans le cadre du stage **AnalystLab Africa** - Cohorte C, Semaine 7.
 
-- 🎥 Démonstration vidéo : *(Bientot)*
+- 🎥 Démonstration vidéo : https://drive.google.com/file/d/1GlxJnH9HsaI6lw7xHe4LwDNo3n8sJArv/view?usp=drive_link
 - 💼 Publication LinkedIn : *(Bientot)*

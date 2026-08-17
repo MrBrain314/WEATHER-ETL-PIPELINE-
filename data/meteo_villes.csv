@@ -1,0 +1,12 @@
+﻿ville,pays,temperature_c,ressenti_c,humidite_pct,pression_hpa,condition,description,vent_kmh,date_heure_locale,extrait_le
+Rennes,France,30.2,30.4,44,1017,Nuageux,Couvert,11.1,2026-08-16 15:27:02,2026-08-16T13:28:18+00:00
+Paris,France,29.6,30.0,47,1016,Nuageux,Couvert,11.1,2026-08-16 15:25:41,2026-08-16T13:28:18+00:00
+Lomé,Togo,29.1,32.9,70,1013,Nuageux,Couvert,24.1,2026-08-16 13:28:19,2026-08-16T13:28:18+00:00
+Abidjan,Côte d'Ivoire,27.0,30.0,83,1015,Nuageux,Couvert,20.4,2026-08-16 13:28:19,2026-08-16T13:28:19+00:00
+Casablanca,Maroc,26.8,28.0,61,1014,Nuageux,Couvert,13.0,2026-08-16 14:24:52,2026-08-16T13:28:19+00:00
+Dakar,Sénégal,30.7,37.7,78,1014,Nuageux,Couvert,14.8,2026-08-16 13:28:19,2026-08-16T13:28:19+00:00
+Cotonou,Bénin,28.0,31.8,78,1013,Nuageux,Couvert,24.1,2026-08-16 14:28:19,2026-08-16T13:28:19+00:00
+Ouagadougou,Burkina Faso,24.1,25.0,94,1013,Nuageux,Couvert,9.3,2026-08-16 13:24:27,2026-08-16T13:28:19+00:00
+Accra,Ghana,27.2,29.6,74,1014,Nuageux,Couvert,24.1,2026-08-16 13:24:40,2026-08-16T13:28:19+00:00
+Douala,Cameroun,26.0,26.0,100,1013,Pluie,Légère pluie,3.7,2026-08-16 14:28:20,2026-08-16T13:28:19+00:00
+Lagos,Nigeria,28.9,32.0,67,1013,Nuageux,Couvert,15.3,2026-08-16 14:28:20,2026-08-16T13:28:19+00:00

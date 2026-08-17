@@ -1,0 +1,11 @@
+# Cle API et secrets - ne jamais publier
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Donnees generees (optionnel : decommente si tu ne veux pas versionner les CSV)
+# data/
